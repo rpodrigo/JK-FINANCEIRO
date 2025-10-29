@@ -53,7 +53,9 @@ z-index: 999;
 }
 
 nav {
-    display: none;
+    /*Aqui estamos ocultamos o menu para versões NOBILIE*/
+    display: none;/* Responsavel por ocultar o menu ou qualquer outra propriedade*/
+    
 }
 
 
