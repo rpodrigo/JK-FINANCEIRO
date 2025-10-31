@@ -1,4 +1,3 @@
-
 /* */
 
 * {
@@ -12,22 +11,23 @@
 }
 
 header {
-    background-color:#c7c1c0d5 ; /*cor de fundo*/
+    background-color: #c7c1c0d5;
+    /*cor de fundo*/
     padding: 2rem;
     /*propriedade interno 32px*/
-display: flex;
-align-items: center;
-justify-content: space-evenly;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
 
-/*header fixo*/
-position: sticky;
-left: 0;
-top: 0;
-z-index: 999;
+    /*header fixo*/
+    position: sticky;
+    left: 0;
+    top: 0;
+    z-index: 999;
 }
 
 .logo-jk {
-    width: 15rem; 
+    width: 15rem;
     height: auto;
 }
 
@@ -49,17 +49,100 @@ z-index: 999;
         background-image: url(imagens/mobaie.png);
         padding: 8rem;
     }
-    
+
 }
 
-nav {
-    /*Aqui estamos ocultamos o menu para versões NOBILIE*/
-    display: none;/* Responsavel por ocultar o menu ou qualquer outra propriedade*/
-    
+
+.section-02 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+    padding: 9rem;
+    /*32px*/
+    flex-wrap: wrap;
+    flex-direction: column;
+
 }
 
+.caixa {
+    background-color: rgb(82, 79, 82);
+    /*cor de fundo da caixa*/
+    color: white;
+    /*cor da letra*/
+    font-size: 1.2rem;
+    /*tamnho da letra*/
+    width: 25%;
+    /*largura de todas as caixas em porcentagem*/
+    height: 17rem;
+    /*altura da caixa*/
+    box-shadow: 10px 10px 20px rgb;
+    /*sombra da caixa*/
+    border-radius: 5px;
+    /*arredondamento da borda*/
+    min-width: 300px;
+    /*largura minína da caixa evita que fique muito pequeno*/
+    transition: 0.8s;
+    /*transmição para o hover*/
+    cursor: pointer;
+    /*ativa cursos do mouse*/
+    padding: 1rem;
+    /*atribuindo um preenchimento interno*/
+}
+
+.pai-caixas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    padding: 2rem;
+}
+
+/*Icones são tratados como texto para estilização*/
+.caixa-icons i {
+    background-color: black;
+    font-size: 32px;
+    margin-top: 1rem;
+    margin-top: 0.8rem;
+}
+
+/*chamei a div dos incones para centralizar os mesmo*/
+.caixa-icons {
+    text-align: center;
+    /*alinhamento dos icones ao centro*/
+}
+
+/*Estiliçao do paragrafo*/
+.texto-caixa p{
+    font-size: 1.2rem; /*tamanho da letra*/
+    margin-bottom: 0.8rem; /*Espaçamento interior*/
+
+}
+/*Estilição do botão*/
+.texto-caixa button {
+    width: 8rem;
+    background-color: blue; /*cor de fundo*/
+    color: white; /*cor da letra*/
+    border: none; /*removendo a borda padrão*/
+    padding: 0.5rem;
+
+}
+
+.text-content h3 {
+    font-size: 2rem; /*tamnho da fonte*/
+    font-weight: 800; /*peso da fonte*/
+    text-transform: uppercase; /*tornando o texto em caixa alta*/
+    margin-bottom: 1.5rem; /*margem inferior do titulo*/
+
+}
+
+.text-content p {
+    color: rgba;
+    text-align: center;
+    font-size: 1.2rem;
+}
 
 
 
 /*@midia vai ser para definir conficurações estilizações para tamanho de tela em especificos*/
-
