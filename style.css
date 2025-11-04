@@ -58,7 +58,7 @@ header {
     align-items: center;
     justify-content: center;
     gap: 2.5rem;
-    padding: 9rem;
+    padding: 1.5rem;
     /*32px*/
     flex-wrap: wrap;
     flex-direction: column;
@@ -143,6 +143,28 @@ header {
     font-size: 1.2rem;
 }
 
+.texto-caixa-01 {
+    width: 25%;
+    height: 17rem;
+    background-image: url(imagens/euro-tower-2867936_1280.bancojpg);
+    background-size: cover;
+    background-position: top;
+    box-shadow: 10px 10px 20px rgd;
+    
+    
+}
+
+.section-03 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90vw;
+    padding: 1.5rem;
+    gap: 3rem;
+    flex-wrap: wrap;
+   
+    
+}
 
 
 /*@midia vai ser para definir conficurações estilizações para tamanho de tela em especificos*/
