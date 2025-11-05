@@ -155,25 +155,27 @@ header {
 }
 
 .section-03 {
+    width: 28rem;
+    align-items: 10rem;
     display: flex;
-    align-items: center;
-    justify-content: center;
     width: 90vw;
-    padding: 1.5rem;
+    align-items: center;
     gap: 3rem;
     flex-wrap: wrap;
    
     
 }
 
-.section-04 {
-    align-items: center;
+.batata {
+    width: 10rem;
     justify-content: center;
-    width: 90vw;
+    height: 10rem;
     padding: 1.5rem;
+    background-color: beige;
 
-}.texte-04 {
-    text-align: center;
+}.div-02 {
+    background-color: url(imagens/IMAGEM\ JK.png); 
+    background-size: center;
 }
 
 form{
