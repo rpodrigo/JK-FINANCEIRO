@@ -114,26 +114,36 @@ header {
 }
 
 /*Estiliçao do paragrafo*/
-.texto-caixa p{
-    font-size: 1.2rem; /*tamanho da letra*/
-    margin-bottom: 0.8rem; /*Espaçamento interior*/
+.texto-caixa p {
+    font-size: 1.2rem;
+    /*tamanho da letra*/
+    margin-bottom: 0.8rem;
+    /*Espaçamento interior*/
 
 }
+
 /*Estilição do botão*/
 .texto-caixa button {
     width: 8rem;
-    background-color: blue; /*cor de fundo*/
-    color: white; /*cor da letra*/
-    border: none; /*removendo a borda padrão*/
+    background-color: blue;
+    /*cor de fundo*/
+    color: white;
+    /*cor da letra*/
+    border: none;
+    /*removendo a borda padrão*/
     padding: 0.5rem;
 
 }
 
 .text-content h3 {
-    font-size: 2rem; /*tamnho da fonte*/
-    font-weight: 800; /*peso da fonte*/
-    text-transform: uppercase; /*tornando o texto em caixa alta*/
-    margin-bottom: 1.5rem; /*margem inferior do titulo*/
+    font-size: 2rem;
+    /*tamnho da fonte*/
+    font-weight: 800;
+    /*peso da fonte*/
+    text-transform: uppercase;
+    /*tornando o texto em caixa alta*/
+    margin-bottom: 1.5rem;
+    /*margem inferior do titulo*/
 
 }
 
@@ -150,40 +160,48 @@ header {
     background-size: cover;
     background-position: top;
     box-shadow: 10px 10px 20px rgd;
-    
-    
+
+
 }
 
 .section-03 {
-    width: 28rem;
-    align-items: 10rem;
+    padding: 8rem;
     display: flex;
-    width: 90vw;
     align-items: center;
+    justify-content: center;
     gap: 3rem;
     flex-wrap: wrap;
-   
-    
+
 }
 
 .batata {
-    width: 10rem;
-    justify-content: center;
+    width: 25%;
     height: 10rem;
     padding: 1.5rem;
     background-color: beige;
+    min-width: 300px;
+    border-radius: 5px;
+    /*arrendadomento de borda*/
+    transition: 0.8s;
+    /*Tempo de transsição*/
+    padding: 1rem;
+    /*preenchimento interno*/
 
-}.div-02 {
-    background-color: url(imagens/IMAGEM\ JK.png); 
-    background-size: center;
 }
 
-form{
+.div-02 {
+    background-color: url(imagens/IMAGEM\ JK.png);
+    background-size: center;
+    background-position: center;
+}
+
+form {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 90vw;
-    padding: 1.5em; ;
+    padding: 1.5em;
+    ;
     flex-direction: column;
     gap: 1rem;
 }
@@ -197,6 +215,46 @@ form{
     gap: 1rem;
 }
 
+.div-01 {
+    text-align: center;
+}
 
+
+.div-01 h2 {
+    margin-top: 2rem;
+}
+
+.div-01 p {
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+.div-01 button {
+    width: 8rem;
+    background-color: blue;
+    /*cor de fundo*/
+    color: white;
+    /*cor da letra*/
+    border: none;
+    /*removendo a borda padrão*/
+    padding: 0.5rem;
+}
+
+.section-04 {
+    padding: 8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.input-email {
+    padding: 0.8rem;
+    width: 23rem;
+    background-color: rgb(243, 237, 237);
+    border: none;
+    margin: 1.5rem;
+}
 
 /*@midia vai ser para definir conficurações estilizações para tamanho de tela em especificos*/
