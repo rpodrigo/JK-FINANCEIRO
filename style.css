@@ -167,7 +167,6 @@ header {
 .section-03 {
     padding: 8rem;
     display: flex;
-    align-items: center;
     justify-content: center;
     gap: 3rem;
     flex-wrap: wrap;
@@ -176,9 +175,8 @@ header {
 
 .batata {
     width: 25%;
-    height: 10rem;
     padding: 1.5rem;
-    background-color: beige;
+    background-color: rgb(80, 80, 79);
     min-width: 300px;
     border-radius: 5px;
     /*arrendadomento de borda*/
@@ -190,10 +188,11 @@ header {
 }
 
 .div-02 {
-    background-color: url(imagens/IMAGEM\ JK.png);
-    background-size: center;
-    background-position: center;
+    background-image: url(imagens/Sem\ Título-1RR.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
 }
+
 
 form {
     display: flex;
@@ -255,6 +254,48 @@ form {
     background-color: rgb(243, 237, 237);
     border: none;
     margin: 1.5rem;
+
+    
 }
 
+footer{
+    background-color: #d8d8c0;
+    color:rgba(60, 61, 61, 0.836) ;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 2rem;
+
+}
+
+.content-pai {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+
+
+}
+
+.socia-midia {
+    padding: 1.5rem;
+}
+
+.socia-midia i {
+    font-size: 2rem;
+    color: white;
+    transition: 0.8s;
+    margin:0.5s ;
+    cursor: pointer;
+
+
+
+}
+
+.social-midia i:hover {
+    color: rbg(86, 85, 85);
+}
 /*@midia vai ser para definir conficurações estilizações para tamanho de tela em especificos*/
