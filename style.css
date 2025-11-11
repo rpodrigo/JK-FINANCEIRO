@@ -2,7 +2,6 @@
 
 * {
     margin: 0;
-    justify-content: center;
     padding: 0;
     list-style: none;
     font-family: DM "Serif Text serif";
@@ -27,13 +26,20 @@ header {
 }
 
 .logo-jk {
-    width: 15rem;
+    width: 8rem;
     height: auto;
 }
 
 .ul-list {
     display: flex;
-    gap: 20px;
+    gap: 10px;
+}
+
+.ul-list li a {
+    text-decoration: none;
+    color: black;
+
+
 }
 
 .section-01 {
@@ -41,32 +47,26 @@ header {
     background-size: cover;
     background-position: top;
     background-repeat: no-repeat;
-    padding: 15rem;
+    padding: 13rem;
 }
 
-@media (max-width: 500px) {
-    .section-01 {
-        background-image: url(imagens/mobaie.png);
-        padding: 8rem;
-    }
-
-}
-
+@media (max-width: 500px) {}
 
 .section-02 {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 2.5rem;
-    padding: 1.5rem;
-    /*32px*/
+    padding: 8rem;
     flex-wrap: wrap;
     flex-direction: column;
 
+
 }
 
+
 .caixa {
-    background-color: rgb(82, 79, 82);
+    background-color: #2a2b2ca6;
     /*cor de fundo da caixa*/
     color: white;
     /*cor da letra*/
@@ -74,7 +74,7 @@ header {
     /*tamnho da letra*/
     width: 25%;
     /*largura de todas as caixas em porcentagem*/
-    height: 17rem;
+    height: 14rem;
     /*altura da caixa*/
     box-shadow: 10px 10px 20px rgb;
     /*sombra da caixa*/
@@ -101,8 +101,8 @@ header {
 
 /*Icones são tratados como texto para estilização*/
 .caixa-icons i {
-    background-color: black;
-    font-size: 32px;
+    color: rgb(10, 10, 10);
+    font-size: 2rem;
     margin-top: 1rem;
     margin-top: 0.8rem;
 }
@@ -125,7 +125,7 @@ header {
 /*Estilição do botão*/
 .texto-caixa button {
     width: 8rem;
-    background-color: blue;
+    background-color: rgb(36, 36, 83);
     /*cor de fundo*/
     color: white;
     /*cor da letra*/
@@ -133,7 +133,13 @@ header {
     /*removendo a borda padrão*/
     padding: 0.5rem;
 
+
 }
+
+.texto-caixa {
+    text-align: center;
+}
+
 
 .text-content h3 {
     font-size: 2rem;
@@ -142,13 +148,13 @@ header {
     /*peso da fonte*/
     text-transform: uppercase;
     /*tornando o texto em caixa alta*/
-    margin-bottom: 1.5rem;
+    margin-bottom: 2rem;
     /*margem inferior do titulo*/
 
 }
 
 .text-content p {
-    color: rgba;
+     color: rgba(60, 59, 59, 0.866);
     text-align: center;
     font-size: 1.2rem;
 }
@@ -175,23 +181,52 @@ header {
 
 .batata {
     width: 25%;
-    padding: 1.5rem;
-    background-color: rgb(80, 80, 79);
-    min-width: 300px;
-    border-radius: 5px;
-    /*arrendadomento de borda*/
-    transition: 0.8s;
-    /*Tempo de transsição*/
-    padding: 1rem;
-    /*preenchimento interno*/
-
+  /*largura para as duas caixas*/
+  height: 18rem;
+  /*altura para as duas caixas*/
+  background-color: rgba(128, 128, 128, 0.524);
+  /*cor fundo*/
+  min-width: 300px;
+  /*largura mínima*/
+  border-radius: 5px;
+  /*arredondamento das bordas*/
+  box-shadow: 10px 10px 20px grey;
+  /*sombra das bordas*/
+  transition: 0.8s;
+  /* tempo de transição*/
+  padding: 1rem;
+  /*preenchimento interno*/
+    
 }
 
-.div-02 {
-    background-image: url(imagens/Sem\ Título-1RR.jpg);
-    background-size: cover;
-    background-repeat: no-repeat;
+.div-01 {
+    text-align: center;
 }
+
+.div-01 h3 {
+     margin-top: 2rem;
+}
+
+.div-01 p {
+  margin-bottom: 2rem;
+  margin-top: 2rem;  
+}
+  
+
+
+.div-01 button {
+  width: 8rem;
+  /*largura*/
+  background-color: rgb(36, 36, 83);
+  /*cor de fundo*/
+  color: white;
+  /*cor da letra*/
+  border: none;
+  /*removendo a borda padrão*/
+  padding: 0.5rem;
+  /*preenchimento interno do botão*/
+}
+
 
 
 form {
@@ -255,12 +290,12 @@ form {
     border: none;
     margin: 1.5rem;
 
-    
+
 }
 
-footer{
+footer {
     background-color: #d8d8c0;
-    color:rgba(60, 61, 61, 0.836) ;
+    color: rgba(60, 61, 61, 0.836);
 
     display: flex;
     justify-content: center;
@@ -288,7 +323,7 @@ footer{
     font-size: 2rem;
     color: white;
     transition: 0.8s;
-    margin:0.5s ;
+    margin: 0.5s;
     cursor: pointer;
 
 
@@ -298,4 +333,5 @@ footer{
 .social-midia i:hover {
     color: rbg(86, 85, 85);
 }
+
 /*@midia vai ser para definir conficurações estilizações para tamanho de tela em especificos*/
