@@ -57,7 +57,7 @@ header {
     align-items: center;
     justify-content: center;
     gap: 2.5rem;
-    padding: 8rem;
+    padding: 0.5rem;
     flex-wrap: wrap;
     flex-direction: column;
 
@@ -143,6 +143,9 @@ header {
 
 .text-content h3 {
     font-size: 2rem;
+    text-align: center;
+    justify-content: center;
+    display: flex;
     /*tamnho da fonte*/
     font-weight: 800;
     /*peso da fonte*/
@@ -226,7 +229,10 @@ header {
   padding: 0.5rem;
   /*preenchimento interno do botão*/
 }
-
+ .div-02 {
+    background-image: url(imagens/Sem\ Título-1bannerRR.jpg);
+    background-position: center;
+ }
 
 
 form {
@@ -275,12 +281,14 @@ form {
 }
 
 .section-04 {
-    padding: 8rem;
+    background-color: gray;
+    padding: 3rem;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
     flex-wrap: wrap;
+
 }
 
 .input-email {
@@ -296,12 +304,11 @@ form {
 footer {
     background-color: #d8d8c0;
     color: rgba(60, 61, 61, 0.836);
-
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     flex-direction: column;
-    padding: 2rem;
+    padding: 0.1rem;
 
 }
 
@@ -333,5 +340,10 @@ footer {
 .social-midia i:hover {
     color: rbg(86, 85, 85);
 }
+
+nav {
+    display: flex;
+}
+
 
 /*@midia vai ser para definir conficurações estilizações para tamanho de tela em especificos*/
