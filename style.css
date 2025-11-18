@@ -344,6 +344,26 @@ footer {
 nav {
     display: flex;
 }
+/*Icone do menu (Humburque*/
+.menu-btn {
+    font-size: 2rem;
+    cursor: pointer;
+    display: none; /*torna o item invisivil só aparece no mobile */
+}
+ 
+.nav-menu {
+    display: none; /*soó irá aparecer no mobile*/
+}
 
+.menu-desktop {
+    /*aQUI estamos ocultando o menu DESTOKP PARA VERSÕES MOBILE*/
+    display: nome;
+    /*Responsavável por ocultar o menu ou qualqwuer outra propriedade*/
+}
+
+.menu-btn {
+    display: flex; /*tornando o menu hamburquer Visível*/
+    margin-right: 3rem; /*posicionamento do menu*/
+}
 
 /*@midia vai ser para definir conficurações estilizações para tamanho de tela em especificos*/
