@@ -366,4 +366,23 @@ nav {
     margin-right: 3rem; /*posicionamento do menu*/
 }
 
+/*menu vertical*/
+.nav-menu {
+    position: absolute; /*começa escondido acima*/
+    top: -30rem; /*ajustamento o alinhamento do menu*/
+    left: -2rem; /*largura total da caixa do menu*/
+    width: 100%; /*largura total da caixa do menu*/
+    height: 30vh; /*altura da caixa do menu*/
+    background-color: #d8d8c8;
+    transition: top 0.3s ease-in-out; /*transição suave*/
+    display: flex; /*alinhamento da borda*/
+    justify-content: center; /*alinhamento vertical*/
+    align-items: center;
+}
+
+.show { /*essa class sera usado pelo javascript para ação do menu*/
+    top: 90px;
+    left: -2rem;
+}
+
 /*@midia vai ser para definir conficurações estilizações para tamanho de tela em especificos*/
